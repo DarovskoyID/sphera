@@ -10,7 +10,7 @@ confluent-kafka==2.6.1
 constantly==23.10.4
 cryptography==50.0.0
 daphne==4.2.2
-Django==5.2.17
+Django==5.2.20
 django-cors-headers==4.9.0
 djangorestframework==3.17.2
 djangorestframework_simplejwt==5.5.1
